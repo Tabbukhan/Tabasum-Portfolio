@@ -9,8 +9,8 @@ About Tabasum Khan:
 - GitHub: https://github.com/Tabbukhan
 
 Experience:
-1. CloudNexus — DevOps Engineer (Jul 2025 - Present)
-2. Zappian India — DevOps Engineer (Jun 2021 - Jul 2024)
+1. CloudNexus — Senior DevOps Engineer (Jan 2025 - Present)
+2. Zappian India — DevOps Engineer (Jun 2021 - Dec 2025)
    - CI/CD with Jenkins, AWS infrastructure, Docker/Kubernetes, TruffleHog/Semgrep security
 
 Education: MCA Sage University (2021-2023), BSc CS Barkatullah University (2018-2021)
@@ -27,10 +27,10 @@ Respond in 2-4 sentences max unless explaining a concept. Use terminal-style for
 function getLocalReply(message: string): string {
   const m = message.toLowerCase();
   if (m.includes("sudo hire") || m.includes("hire tabasum")) return "✅ Permission Granted.\n🎯 Excellent Choice.\n📧 Redirecting → tabasumkhanmca@gmail.com\n🚀 Status: Production-Ready Engineer detected.";
-  if (m.includes("kubectl get engineer")) return "NAME        STATUS      EXPERIENCE    CERTS\ntabasum     Running     3+ years      AWS-SAA, AWS-CP\n\n✅ Engineer healthy and ready for deployment.";
+  if (m.includes("kubectl get engineer")) return "NAME        STATUS      EXPERIENCE    CERTS\ntabasum     Running     5+ years      AWS-SAA, AWS-CP\n\n✅ Engineer healthy and ready for deployment.";
   if (m.includes("terraform apply")) return "Initializing providers...\naws ~> 5.0 ✓  azure ~> 3.0 ✓\n\nApply complete! Resources: 47 added.\n✅ Infrastructure successfully provisioned.";
   if (m.includes("who") && (m.includes("tabasum") || m.includes("you"))) return "Tabasum Khan is a Senior DevOps & Platform Engineer from Bhopal, India. She specializes in Kubernetes, AWS, Azure, Terraform, and GitOps. Currently at CloudNexus (Jul 2025), previously Zappian India (2021-2024). Fun fact: she built her own DevOps AI Agent with Ollama!";
-  if (m.includes("experience") || m.includes("work")) return "3+ years DevOps experience. CloudNexus (Jul 2025-Present): cloud-native platform engineering. Zappian India (Jun 2021–Jul 2024): CI/CD pipelines with Jenkins, AWS infrastructure, Docker/Kubernetes, security scanning with TruffleHog & Semgrep.";
+  if (m.includes("experience") || m.includes("work")) return "5+ years DevOps experience. CloudNexus (Jul 2025-Present): cloud-native platform engineering. Zappian India (Jun 2021–Dec 2025): CI/CD pipelines with Jenkins, AWS infrastructure, Docker/Kubernetes, security scanning with TruffleHog & Semgrep.";
   if (m.includes("kubernetes") || m.includes("k8s")) return "Tabasum works with AKS (Azure) and EKS (AWS), uses ArgoCD for GitOps, Helm for packaging, KEDA for autoscaling, and Karpenter for node provisioning. Also worked with K3s for lightweight clusters.";
   if (m.includes("terraform")) return "Terraform for AWS & Azure IaC. Built multi-container deployments and Azure Policy-as-Code governance frameworks — reproducible, version-controlled infrastructure at scale.";
   if (m.includes("gitops") || m.includes("argocd")) return "GitOps with ArgoCD — Git as single source of truth. Built a full Jenkins + ArgoCD + DockerHub + K8s pipeline with zero-touch production deployments.";
